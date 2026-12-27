@@ -1,0 +1,206 @@
+.egesz-task {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-5);
+  padding: var(--space-5) var(--space-4) var(--space-8);
+}
+
+.egesz-header {
+  width: 100%;
+  max-width: 1000px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.egesz-header > div {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.egesz-header a {
+  color: var(--color-primary);
+  font-size: var(--text-sm);
+}
+
+.egesz-home-header {
+  text-align: center;
+}
+
+.egesz-home-subtitle {
+  margin: var(--space-2) 0 0;
+  color: var(--color-ink-muted);
+}
+
+.egesz-home-nav {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.egesz-home-nav .task-nav-item {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.egesz-rule,
+.egesz-explain {
+  width: 100%;
+  max-width: 640px;
+  margin: 0;
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-primary-bg);
+  border: 1px solid var(--color-primary-border);
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+  color: var(--color-ink);
+}
+
+.egesz-rule .money-token,
+.egesz-explain .money-token,
+.egesz-home-subtitle .money-token {
+  vertical-align: middle;
+  margin: 0 2px;
+}
+
+.egesz-explain p {
+  margin: 0;
+}
+
+.egesz-explain ul {
+  margin: var(--space-2) 0;
+  padding-left: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.egesz-explain li {
+  list-style: none;
+  line-height: 1.6;
+}
+
+.egesz-exercise {
+  margin: 0;
+  font-size: var(--text-lg);
+  color: var(--color-ink);
+  text-align: center;
+}
+
+.egesz-exercise strong {
+  font-variant-numeric: tabular-nums;
+  color: var(--color-primary);
+}
+
+.egesz-step {
+  width: 100%;
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.egesz-step h2 {
+  align-self: flex-start;
+  margin: 0;
+  font-size: var(--text-base);
+  color: var(--color-ink);
+}
+
+.egesz-hint {
+  margin: 0;
+  align-self: flex-start;
+  font-size: var(--text-sm);
+  color: var(--color-ink-muted);
+}
+
+.egesz-answer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-size: var(--text-lg);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.egesz-answer input {
+  width: 5ch;
+  min-height: var(--touch-target-min);
+  padding: var(--space-2);
+  font: inherit;
+  text-align: center;
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-sm);
+}
+
+.egesz-sign,
+.egesz-choice {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.egesz-sign button,
+.egesz-choice button {
+  min-width: var(--touch-target-min);
+  min-height: var(--touch-target-min);
+  padding: var(--space-1) var(--space-3);
+  font: inherit;
+  color: var(--color-primary);
+  background: var(--color-surface);
+  border: 2px solid var(--color-primary-border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+.egesz-sign button.is-selected,
+.egesz-choice button.is-selected {
+  color: var(--color-surface);
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.egesz-sign button:disabled,
+.egesz-choice button:disabled {
+  cursor: default;
+}
+
+.egesz-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+}
+
+.egesz-actions > button {
+  min-height: var(--touch-target-min);
+  padding: var(--space-3) var(--space-5);
+  font-size: var(--text-base);
+  font-weight: 600;
+  color: var(--color-surface);
+  background: var(--color-primary);
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+}
+
+.egesz-actions > button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.egesz-reset-score {
+  font-size: var(--text-sm);
+  color: var(--color-ink-muted);
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-decoration: underline;
+  padding: 0;
+}

@@ -13,6 +13,9 @@ import OrderNumbersTask from './tasks/OrderNumbersTask'
 import DigitValuesTask from './tasks/DigitValuesTask'
 import NumberBuilderTask from './tasks/NumberBuilderTask'
 import WrittenDivisionTask from './tasks/WrittenDivisionTask'
+import EgeszHome from './egesz/EgeszHome'
+import IntroGame from './egesz/IntroGame'
+import OperationGame from './egesz/OperationGame'
 import SetsIntroTask from './halmazok/SetsIntroTask'
 import OnePropertyTask from './halmazok/OnePropertyTask'
 import TwoPropertiesTask from './halmazok/TwoPropertiesTask'
@@ -31,6 +34,14 @@ const TASKS = [
   { label: 'A tökéletes pénztárgép', view: 'cash-register' },
   { label: 'SzámAlkotó', view: 'number-builder' },
 ]
+
+// ?view= → game id in utils/moneyCards.js (A nagy pénzszerzés)
+const EGESZ_GAMES = {
+  'egesz-pozitiv-hozzaadas': 'add-positive',
+  'egesz-pozitiv-kivonas': 'subtract-positive',
+  'egesz-negativ-hozzaadas': 'add-negative',
+  'egesz-negativ-kivonas': 'subtract-negative',
+}
 
 function App() {
   // Which subject area is showing on the plain (no ?view=) URL. Not
@@ -93,6 +104,18 @@ function App() {
 
   if (view === 'written-division') {
     return <WrittenDivisionTask />
+  }
+
+  if (view === 'egesz') {
+    return <EgeszHome />
+  }
+
+  if (view === 'egesz-bevezeto') {
+    return <IntroGame />
+  }
+
+  if (EGESZ_GAMES[view]) {
+    return <OperationGame key={view} gameId={EGESZ_GAMES[view]} />
   }
 
   if (view === 'words-demo') {
@@ -181,6 +204,9 @@ function App() {
         </a>
         <a className="task-nav-item" href="?view=written-division">
           Írásbeli osztás
+        </a>
+        <a className="task-nav-item" href="?view=egesz">
+          Egész számok
         </a>
       </div>
 
